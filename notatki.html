@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planer zadań</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glowny">
+        <section class="boczny">
+            <img src="obraz.jpg" alt="notatki">
+        </section>
+        <div class="prawa">
+            <header>
+                <h2>Moje zadania</h2>
+            </header>
+            <nav>
+                <input type="text" id="noweZadanie" placeholder="Dodaj zadanie">
+                <button id="przyciskDodaj">Dodaj</button>
+            </nav>
+            <main>
+                <ul id="listaZadan">
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Wyprowadzić psa</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Gimnastyka</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Zakupy</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Spacer z kumplem</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Odrabianie lekcji z młodszą siostrą</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                    <li data-cofniecia="0">
+                        <span class="tekst-zadania">Projekt na geografię</span>
+                        <button onclick="przekresl(this)">Wykonane</button>
+                    </li>
+                </ul>
+            </main>
+            <footer>
+                <h3>Notatki: Mikolaj Kowalski</h3>
+            </footer>
+        </div>
+    </div>
+    <script src="skrypt.js"></script>
+</body>
+</html>
