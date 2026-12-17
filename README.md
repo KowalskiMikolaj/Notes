@@ -1,1 +1,1 @@
-# Notes
+A simple web app built with HTML, CSS, and JavaScript for adding personal notes, marking them as done, and undoing accidental clicks. To run it, just download all 4 files (including `obraz.jpg`) and put them in the same folder. Then simply open `notatki.html` in your browser and you're good to go.
